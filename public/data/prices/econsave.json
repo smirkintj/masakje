@@ -1,0 +1,79 @@
+{
+ "source": "Econsave weekly catalogue, West Malaysia",
+ "url": "https://econsave.com.my/wp-content/uploads/2026/11/WM22-3-1.pdf",
+ "page": "https://econsave.com.my/promotion/west_malaysia_catalogue_1/",
+ "valid_from": "2026-11-13",
+ "valid_to": "2026-11-24",
+ "fetchedAt": "2026-11-23T00:24:52Z",
+ "flyerItems": 307,
+ "tokens": {
+  "prompt_tokens": 21741,
+  "completion_tokens": 8990
+ },
+ "items": {
+  "potato": {
+   "per": 1.79,
+   "title": "Ubi Kentang",
+   "size": "1kg",
+   "price": 1.79,
+   "deal": "9.5KG/BAG RM16.50",
+   "page": 1
+  },
+  "tomato": {
+   "per": 6.99,
+   "title": "Tomato Kecil (Cherry Tomato)",
+   "size": "1Kg",
+   "price": 6.99,
+   "deal": "",
+   "page": 2
+  },
+  "cauliflower": {
+   "per": 4.59,
+   "title": "Kobis Bunga",
+   "size": "1Kg",
+   "price": 4.59,
+   "deal": "",
+   "page": 2
+  },
+  "pak_choy": {
+   "per": 2.99,
+   "title": "Pak Choy",
+   "size": "1Kg",
+   "price": 2.99,
+   "deal": "",
+   "page": 2
+  },
+  "cabbage": {
+   "per": 2.99,
+   "title": "Kubis Bulat Cameron",
+   "size": "1Kg",
+   "price": 2.99,
+   "deal": "",
+   "page": 2
+  },
+  "chicken_wing": {
+   "per": 12.99,
+   "title": "Kepak Ayam",
+   "size": "1Kg",
+   "price": 12.99,
+   "deal": "",
+   "page": 3
+  },
+  "ikan_bilis": {
+   "per": 15.9,
+   "title": "Ikan Bilis Kasar",
+   "size": "1Kg",
+   "price": 15.9,
+   "deal": "",
+   "page": 3
+  },
+  "squid": {
+   "per": 15.9,
+   "title": "Frz Squid Tentacles",
+   "size": "1Kg",
+   "price": 15.9,
+   "deal": "",
+   "page": 3
+  }
+ }
+}
