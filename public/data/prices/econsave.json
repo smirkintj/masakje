@@ -1,79 +1,152 @@
 {
  "source": "Econsave weekly catalogue, West Malaysia",
- "url": "https://econsave.com.my/wp-content/uploads/2026/11/WM22-3-1.pdf",
+ "url": "https://econsave.com.my/wp-content/uploads/2026/11/WB-WM_M23_2711-0812.pdf",
  "page": "https://econsave.com.my/promotion/west_malaysia_catalogue_1/",
- "valid_from": "2026-11-13",
- "valid_to": "2026-11-24",
- "fetchedAt": "2026-11-23T00:24:52Z",
- "flyerItems": 307,
+ "valid_from": null,
+ "valid_to": null,
+ "fetchedAt": "2026-11-30T01:28:06Z",
+ "flyerItems": 312,
  "tokens": {
-  "prompt_tokens": 21741,
-  "completion_tokens": 8990
+  "prompt_tokens": 22030,
+  "completion_tokens": 9489
  },
  "items": {
-  "potato": {
-   "per": 1.79,
-   "title": "Ubi Kentang",
+  "carrot": {
+   "per": 1.99,
+   "title": "Lobak Merah",
    "size": "1kg",
-   "price": 1.79,
-   "deal": "9.5KG/BAG RM16.50",
+   "price": 1.99,
+   "deal": "RM19.00 / 1CTN (10KG)",
    "page": 1
   },
-  "tomato": {
+  "chinese_cabbage": {
+   "per": 5.99,
+   "title": "Kobis Panjang (Chinese Cabbage)",
+   "size": "1Kg",
+   "price": 5.99,
+   "deal": "",
+   "page": 2
+  },
+  "ginger": {
    "per": 6.99,
-   "title": "Tomato Kecil (Cherry Tomato)",
+   "title": "Halia Tua (Bentong Thailand)",
    "size": "1Kg",
    "price": 6.99,
    "deal": "",
    "page": 2
   },
-  "cauliflower": {
-   "per": 4.59,
-   "title": "Kobis Bunga",
+  "dried_chili": {
+   "per": 19.9,
+   "title": "Cili Kering Wonder Hot",
    "size": "1Kg",
-   "price": 4.59,
-   "deal": "",
-   "page": 2
+   "price": 19.9,
+   "deal": "RM190 Guni (9.5Kg)",
+   "page": 3
   },
-  "pak_choy": {
-   "per": 2.99,
-   "title": "Pak Choy",
+  "chicken_breast": {
+   "per": 9.99,
+   "title": "Dada Ayam Berkulit Lembut",
    "size": "1Kg",
-   "price": 2.99,
+   "price": 9.99,
    "deal": "",
-   "page": 2
+   "page": 3
   },
-  "cabbage": {
-   "per": 2.99,
-   "title": "Kubis Bulat Cameron",
+  "mutton": {
+   "per": 18.9,
+   "title": "Australia Mutton Narrow Bone",
    "size": "1Kg",
-   "price": 2.99,
-   "deal": "",
-   "page": 2
-  },
-  "chicken_wing": {
-   "per": 12.99,
-   "title": "Kepak Ayam",
-   "size": "1Kg",
-   "price": 12.99,
+   "price": 18.9,
    "deal": "",
    "page": 3
   },
   "ikan_bilis": {
-   "per": 15.9,
-   "title": "Ikan Bilis Kasar",
+   "per": 36.9,
+   "title": "Ikan Bilis Kun Sua Langkawi",
    "size": "1Kg",
-   "price": 15.9,
+   "price": 36.9,
    "deal": "",
    "page": 3
   },
-  "squid": {
-   "per": 15.9,
-   "title": "Frz Squid Tentacles",
+  "dried_shrimp": {
+   "per": 5.99,
+   "title": "Udang Kering",
    "size": "1Kg",
-   "price": 15.9,
+   "price": 59.9,
    "deal": "",
    "page": 3
+  },
+  "peanuts": {
+   "per": 9.9,
+   "title": "Shandong Kacang Tanah",
+   "size": "1Kg",
+   "price": 9.9,
+   "deal": "",
+   "page": 3
+  },
+  "cheese": {
+   "per": 10.25,
+   "title": "Kraft Singles Cheese Slice Original Low Fat 256gm",
+   "size": "Each",
+   "price": 10.5,
+   "deal": "",
+   "page": 4
+  },
+  "milk": {
+   "per": 7.34,
+   "title": "Marigold HL Milk - Plain/Advance 1.88L",
+   "size": "Each",
+   "price": 13.79,
+   "deal": "",
+   "page": 4
+  },
+  "rice": {
+   "per": 27.9,
+   "title": "Naga Mutara Siam Super Rice",
+   "size": "10kg",
+   "price": 27.9,
+   "deal": "",
+   "page": 8
+  },
+  "bihun": {
+   "per": 1.99,
+   "title": "Jati Bihun",
+   "size": "380gm",
+   "price": 1.89,
+   "deal": "",
+   "page": 5
+  },
+  "oyster_sauce": {
+   "per": 3.27,
+   "title": "Nona Oyster Sauce",
+   "size": "510GM",
+   "price": 4.9,
+   "deal": "",
+   "page": 5
+  },
+  "soy_light": {
+   "per": 5.01,
+   "title": "TST Elephant Brand Superior Soy Sauce",
+   "size": "740ml",
+   "price": 10.9,
+   "deal": "",
+   "page": 5
+  },
+  "chili_sauce": {
+   "per": 1.67,
+   "title": "Kimball Chilli Sauce",
+   "size": "1kg",
+   "price": 4.9,
+   "deal": "",
+   "page": 5
+  },
+  "santan": {
+   "per": 2.2,
+   "title": "Emna Coconut Cream",
+   "size": "1L",
+   "price": 10.99,
+   "deal": "",
+   "page": 5
   }
- }
+ },
+ "warning": "No validity dates found on the catalogue; the app ignores it"
 }
