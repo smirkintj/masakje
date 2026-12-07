@@ -4,26 +4,34 @@
  "page": "https://econsave.com.my/promotion/west_malaysia_catalogue_1/",
  "valid_from": null,
  "valid_to": null,
- "fetchedAt": "2026-11-30T01:28:06Z",
- "flyerItems": 312,
+ "fetchedAt": "2026-12-07T01:18:49Z",
+ "flyerItems": 318,
  "tokens": {
-  "prompt_tokens": 22030,
-  "completion_tokens": 9489
+  "prompt_tokens": 22270,
+  "completion_tokens": 9839
  },
  "items": {
   "carrot": {
    "per": 1.99,
    "title": "Lobak Merah",
-   "size": "1kg",
+   "size": "1Kg",
    "price": 1.99,
-   "deal": "RM19.00 / 1CTN (10KG)",
+   "deal": "",
    "page": 1
   },
   "chinese_cabbage": {
    "per": 5.99,
-   "title": "Kobis Panjang (Chinese Cabbage)",
+   "title": "Kobis Panjang (China)",
    "size": "1Kg",
    "price": 5.99,
+   "deal": "",
+   "page": 2
+  },
+  "bayam": {
+   "per": 4.99,
+   "title": "Bayam Hijau",
+   "size": "1Kg",
+   "price": 4.99,
    "deal": "",
    "page": 2
   },
@@ -32,6 +40,14 @@
    "title": "Halia Tua (Bentong Thailand)",
    "size": "1Kg",
    "price": 6.99,
+   "deal": "",
+   "page": 2
+  },
+  "potato": {
+   "per": 4.99,
+   "title": "Kentang Import",
+   "size": "1Kg",
+   "price": 4.99,
    "deal": "",
    "page": 2
   },
@@ -45,7 +61,7 @@
   },
   "chicken_breast": {
    "per": 9.99,
-   "title": "Dada Ayam Berkulit Lembut",
+   "title": "Dada Ayam Berstulang Lembut",
    "size": "1Kg",
    "price": 9.99,
    "deal": "",
@@ -56,6 +72,14 @@
    "title": "Australia Mutton Narrow Bone",
    "size": "1Kg",
    "price": 18.9,
+   "deal": "",
+   "page": 3
+  },
+  "cockle": {
+   "per": 27.25,
+   "title": "FS Isi Kerang (400gm)",
+   "size": "1Pkt",
+   "price": 10.9,
    "deal": "",
    "page": 3
   },
@@ -83,51 +107,27 @@
    "deal": "",
    "page": 3
   },
+  "butter": {
+   "per": 4.9,
+   "title": "Emborg Cook & Bake Salted Unsalted",
+   "size": "250g",
+   "price": 4.9,
+   "deal": "",
+   "page": 4
+  },
   "cheese": {
-   "per": 10.25,
-   "title": "Kraft Singles Cheese Slice Original Low Fat 256gm",
-   "size": "Each",
+   "per": 10.5,
+   "title": "Kraft Singles Cheese Slice Original Low Fat",
+   "size": "250g",
    "price": 10.5,
    "deal": "",
    "page": 4
   },
-  "milk": {
-   "per": 7.34,
-   "title": "Marigold HL Milk - Plain/Advance 1.88L",
-   "size": "Each",
-   "price": 13.79,
-   "deal": "",
-   "page": 4
-  },
-  "rice": {
-   "per": 27.9,
-   "title": "Naga Mutara Siam Super Rice",
-   "size": "10kg",
-   "price": 27.9,
-   "deal": "",
-   "page": 8
-  },
   "bihun": {
    "per": 1.99,
-   "title": "Jati Bihun",
-   "size": "380gm",
-   "price": 1.89,
-   "deal": "",
-   "page": 5
-  },
-  "oyster_sauce": {
-   "per": 3.27,
-   "title": "Nona Oyster Sauce",
-   "size": "510GM",
-   "price": 4.9,
-   "deal": "",
-   "page": 5
-  },
-  "soy_light": {
-   "per": 5.01,
-   "title": "TST Elephant Brand Superior Soy Sauce",
-   "size": "740ml",
-   "price": 10.9,
+   "title": "Cap Istana Bihun",
+   "size": "3kg",
+   "price": 14.9,
    "deal": "",
    "page": 5
   },
@@ -139,6 +139,14 @@
    "deal": "",
    "page": 5
   },
+  "tomato_sauce": {
+   "per": 2.5,
+   "title": "Life Junzo Tomato Ketchup",
+   "size": "725g",
+   "price": 5.49,
+   "deal": "",
+   "page": 5
+  },
   "santan": {
    "per": 2.2,
    "title": "Emna Coconut Cream",
@@ -146,6 +154,14 @@
    "price": 10.99,
    "deal": "",
    "page": 5
+  },
+  "rice": {
+   "per": 27.9,
+   "title": "Naga Mutara Siam Super Rice",
+   "size": "10Kg",
+   "price": 27.9,
+   "deal": "",
+   "page": 8
   }
  },
  "warning": "No validity dates found on the catalogue; the app ignores it"
