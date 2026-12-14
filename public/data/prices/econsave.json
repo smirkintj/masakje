@@ -1,167 +1,143 @@
 {
  "source": "Econsave weekly catalogue, West Malaysia",
- "url": "https://econsave.com.my/wp-content/uploads/2026/11/WB-WM_M23_2711-0812.pdf",
+ "url": "https://econsave.com.my/wp-content/uploads/2026/12/M24-WM-2.pdf",
  "page": "https://econsave.com.my/promotion/west_malaysia_catalogue_1/",
  "valid_from": null,
  "valid_to": null,
- "fetchedAt": "2026-12-07T01:18:49Z",
- "flyerItems": 318,
+ "fetchedAt": "2026-12-14T08:40:58Z",
+ "flyerItems": 320,
  "tokens": {
-  "prompt_tokens": 22270,
-  "completion_tokens": 9839
+  "prompt_tokens": 22088,
+  "completion_tokens": 9580
  },
  "items": {
-  "carrot": {
-   "per": 1.99,
-   "title": "Lobak Merah",
-   "size": "1Kg",
-   "price": 1.99,
-   "deal": "",
+  "garlic": {
+   "per": 6.9,
+   "title": "Bawang Putih (Jintan)",
+   "size": "1kg (14.5kg)",
+   "price": 6.9,
+   "deal": "BAG RM100",
    "page": 1
   },
   "chinese_cabbage": {
-   "per": 5.99,
-   "title": "Kobis Panjang (China)",
-   "size": "1Kg",
-   "price": 5.99,
-   "deal": "",
-   "page": 2
-  },
-  "bayam": {
    "per": 4.99,
-   "title": "Bayam Hijau",
-   "size": "1Kg",
+   "title": "Yuen Siew Pak",
+   "size": "1kg",
    "price": 4.99,
    "deal": "",
    "page": 2
   },
-  "ginger": {
-   "per": 6.99,
-   "title": "Halia Tua (Bentong Thailand)",
-   "size": "1Kg",
-   "price": 6.99,
+  "sawi": {
+   "per": 4.59,
+   "title": "Sawi Kerinting",
+   "size": "1kg",
+   "price": 4.59,
    "deal": "",
    "page": 2
   },
-  "potato": {
-   "per": 4.99,
-   "title": "Kentang Import",
-   "size": "1Kg",
-   "price": 4.99,
-   "deal": "",
-   "page": 2
-  },
-  "dried_chili": {
-   "per": 19.9,
-   "title": "Cili Kering Wonder Hot",
-   "size": "1Kg",
-   "price": 19.9,
-   "deal": "RM190 Guni (9.5Kg)",
-   "page": 3
-  },
-  "chicken_breast": {
-   "per": 9.99,
-   "title": "Dada Ayam Berstulang Lembut",
-   "size": "1Kg",
-   "price": 9.99,
+  "chicken_wing": {
+   "per": 12.99,
+   "title": "Kepak Ayam",
+   "size": "1kg",
+   "price": 12.99,
    "deal": "",
    "page": 3
   },
-  "mutton": {
-   "per": 18.9,
-   "title": "Australia Mutton Narrow Bone",
-   "size": "1Kg",
-   "price": 18.9,
+  "prawn": {
+   "per": 37.25,
+   "title": "Frozen Vannamei Shrimp (400g)",
+   "size": "Each",
+   "price": 14.9,
    "deal": "",
    "page": 3
   },
-  "cockle": {
-   "per": 27.25,
-   "title": "FS Isi Kerang (400gm)",
+  "squid": {
+   "per": 15.9,
+   "title": "Frz Squid Tentacles",
    "size": "1Pkt",
-   "price": 10.9,
+   "price": 15.9,
    "deal": "",
    "page": 3
   },
   "ikan_bilis": {
-   "per": 36.9,
-   "title": "Ikan Bilis Kun Sua Langkawi",
-   "size": "1Kg",
-   "price": 36.9,
-   "deal": "",
-   "page": 3
-  },
-  "dried_shrimp": {
-   "per": 5.99,
-   "title": "Udang Kering",
-   "size": "1Kg",
-   "price": 59.9,
+   "per": 35.9,
+   "title": "Ikan Bilis Sedang Putih Langkawi",
+   "size": "1kg",
+   "price": 35.9,
    "deal": "",
    "page": 3
   },
   "peanuts": {
-   "per": 9.9,
-   "title": "Shandong Kacang Tanah",
-   "size": "1Kg",
-   "price": 9.9,
+   "per": 10.9,
+   "title": "Kacang Tanah Tanpa Kulit",
+   "size": "1kg",
+   "price": 10.9,
    "deal": "",
    "page": 3
   },
-  "butter": {
-   "per": 4.9,
-   "title": "Emborg Cook & Bake Salted Unsalted",
-   "size": "250g",
-   "price": 4.9,
-   "deal": "",
-   "page": 4
-  },
   "cheese": {
-   "per": 10.5,
-   "title": "Kraft Singles Cheese Slice Original Low Fat",
-   "size": "250g",
-   "price": 10.5,
+   "per": 16.88,
+   "title": "Embrog Red Cheddar/ Mozzarella / Md Cheddar Shredded",
+   "size": "200gm",
+   "price": 13.5,
    "deal": "",
    "page": 4
   },
-  "bihun": {
-   "per": 1.99,
-   "title": "Cap Istana Bihun",
-   "size": "3kg",
-   "price": 14.9,
+  "butter": {
+   "per": 16.29,
+   "title": "SCS Salted/ Unsalted Butter",
+   "size": "227gm",
+   "price": 14.79,
+   "deal": "Purchase RM38 & above FREE 1x900ml Container (Assorted)",
+   "page": 4
+  },
+  "rice": {
+   "per": 27.5,
+   "title": "TWR Utara Import Rice",
+   "size": "10kg",
+   "price": 27.5,
+   "deal": "",
+   "page": 5
+  },
+  "kicap_manis": {
+   "per": 3.45,
+   "title": "Rosaku Kicap Manis Lemak Manis",
+   "size": "335ml",
+   "price": 3.4,
    "deal": "",
    "page": 5
   },
   "chili_sauce": {
-   "per": 1.67,
-   "title": "Kimball Chilli Sauce",
-   "size": "1kg",
-   "price": 4.9,
-   "deal": "",
+   "per": 2.95,
+   "title": "Kimball Chili Sauce",
+   "size": "725gm",
+   "price": 6.29,
+   "deal": "RM 74 CTN",
    "page": 5
   },
-  "tomato_sauce": {
-   "per": 2.5,
-   "title": "Life Junzo Tomato Ketchup",
-   "size": "725g",
-   "price": 5.49,
+  "soup_spice": {
+   "per": 6.99,
+   "title": "Adabi Perencah Sup",
+   "size": "250gm",
+   "price": 6.99,
    "deal": "",
    "page": 5
   },
   "santan": {
-   "per": 2.2,
-   "title": "Emna Coconut Cream",
-   "size": "1L",
-   "price": 10.99,
+   "per": 1.78,
+   "title": "M&S Coconut Milk",
+   "size": "5 x 200ml",
+   "price": 8.9,
    "deal": "",
    "page": 5
   },
-  "rice": {
-   "per": 27.9,
-   "title": "Naga Mutara Siam Super Rice",
-   "size": "10Kg",
-   "price": 27.9,
+  "milk": {
+   "per": 5.49,
+   "title": "Marigold UHT Milk (Assorted)",
+   "size": "1L",
+   "price": 5.49,
    "deal": "",
-   "page": 8
+   "page": 6
   }
  },
  "warning": "No validity dates found on the catalogue; the app ignores it"
