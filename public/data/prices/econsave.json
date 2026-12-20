@@ -4,58 +4,34 @@
  "page": "https://econsave.com.my/promotion/west_malaysia_catalogue_1/",
  "valid_from": null,
  "valid_to": null,
- "fetchedAt": "2026-12-14T08:40:58Z",
- "flyerItems": 320,
+ "fetchedAt": "2026-12-20T22:34:09Z",
+ "flyerItems": 323,
  "tokens": {
-  "prompt_tokens": 22088,
-  "completion_tokens": 9580
+  "prompt_tokens": 22442,
+  "completion_tokens": 10138
  },
  "items": {
   "garlic": {
    "per": 6.9,
-   "title": "Bawang Putih (Jintan)",
-   "size": "1kg (14.5kg)",
+   "title": "Bawang Putih Jintang (14.5KG) BAG",
+   "size": "1Kg",
    "price": 6.9,
    "deal": "BAG RM100",
    "page": 1
   },
-  "chinese_cabbage": {
-   "per": 4.99,
-   "title": "Yuen Siew Pak",
+  "chicken": {
+   "per": 6.99,
+   "title": "Rusuk Ayam",
    "size": "1kg",
-   "price": 4.99,
+   "price": 6.99,
    "deal": "",
-   "page": 2
-  },
-  "sawi": {
-   "per": 4.59,
-   "title": "Sawi Kerinting",
-   "size": "1kg",
-   "price": 4.59,
-   "deal": "",
-   "page": 2
+   "page": 3
   },
   "chicken_wing": {
    "per": 12.99,
    "title": "Kepak Ayam",
    "size": "1kg",
    "price": 12.99,
-   "deal": "",
-   "page": 3
-  },
-  "prawn": {
-   "per": 37.25,
-   "title": "Frozen Vannamei Shrimp (400g)",
-   "size": "Each",
-   "price": 14.9,
-   "deal": "",
-   "page": 3
-  },
-  "squid": {
-   "per": 15.9,
-   "title": "Frz Squid Tentacles",
-   "size": "1Pkt",
-   "price": 15.9,
    "deal": "",
    "page": 3
   },
@@ -67,6 +43,30 @@
    "deal": "",
    "page": 3
   },
+  "santan": {
+   "per": 1.78,
+   "title": "M&S Coconut Milk",
+   "size": "5 x 200ml",
+   "price": 8.9,
+   "deal": "",
+   "page": 5
+  },
+  "sawi": {
+   "per": 4.59,
+   "title": "Sawi Kerinting",
+   "size": "1Kg",
+   "price": 4.59,
+   "deal": "",
+   "page": 2
+  },
+  "fish_selar": {
+   "per": 6.99,
+   "title": "Frz Lung",
+   "size": "1kg",
+   "price": 6.99,
+   "deal": "",
+   "page": 3
+  },
   "peanuts": {
    "per": 10.9,
    "title": "Kacang Tanah Tanpa Kulit",
@@ -75,44 +75,20 @@
    "deal": "",
    "page": 3
   },
-  "cheese": {
-   "per": 16.88,
-   "title": "Embrog Red Cheddar/ Mozzarella / Md Cheddar Shredded",
-   "size": "200gm",
-   "price": 13.5,
-   "deal": "",
-   "page": 4
-  },
   "butter": {
    "per": 16.29,
-   "title": "SCS Salted/ Unsalted Butter",
+   "title": "SCS Salted/Unsalted Butter",
    "size": "227gm",
    "price": 14.79,
-   "deal": "Purchase RM38 & above FREE 1x900ml Container (Assorted)",
+   "deal": "",
    "page": 4
   },
-  "rice": {
-   "per": 27.5,
-   "title": "TWR Utara Import Rice",
-   "size": "10kg",
-   "price": 27.5,
+  "tamarind": {
+   "per": 1.93,
+   "title": "Adabi Tamarind",
+   "size": "610gm",
+   "price": 5.9,
    "deal": "",
-   "page": 5
-  },
-  "kicap_manis": {
-   "per": 3.45,
-   "title": "Rosaku Kicap Manis Lemak Manis",
-   "size": "335ml",
-   "price": 3.4,
-   "deal": "",
-   "page": 5
-  },
-  "chili_sauce": {
-   "per": 2.95,
-   "title": "Kimball Chili Sauce",
-   "size": "725gm",
-   "price": 6.29,
-   "deal": "RM 74 CTN",
    "page": 5
   },
   "soup_spice": {
@@ -122,22 +98,6 @@
    "price": 6.99,
    "deal": "",
    "page": 5
-  },
-  "santan": {
-   "per": 1.78,
-   "title": "M&S Coconut Milk",
-   "size": "5 x 200ml",
-   "price": 8.9,
-   "deal": "",
-   "page": 5
-  },
-  "milk": {
-   "per": 5.49,
-   "title": "Marigold UHT Milk (Assorted)",
-   "size": "1L",
-   "price": 5.49,
-   "deal": "",
-   "page": 6
   }
  },
  "warning": "No validity dates found on the catalogue; the app ignores it"
